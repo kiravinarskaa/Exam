@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Assignment Showcase | Kira</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation menu -->
+  <nav>
+    <h2>Kira Showcase</h2>
+    <ul>
+      <li><a href="#home">Profile</a></li>
+      <li><a href="#mini-project">Mini Project</a></li>
+      <li><a href="#tasks">Tasks</a></li>
+      <li><a href="#cv">CV Page</a></li>
+    </ul>
+  </nav>
+
+  <!-- Profile Page / Home Section -->
+  <section id="home">
+    <div class="home-text">
+      <h1>Hello, I am <span>Kira</span></h1>
+      <p>
+        Welcome to my JavaScript assignment showcase webpage. This website contains
+        my profile page, mini project information, and 30 working JavaScript tasks.
+      </p>
+
+      <div class="info-card">
+        <p><strong>Full Name:</strong> Kira Vinarskaa</p>
+        <p><strong>Class / Group:</strong> 4430</p>
+        <p><strong>Subject:</strong> Web Technologies</p>
+        <p><strong>Date:</strong> 07.05.2026</p>
+        <p><strong>Interest:</strong> Cybersecurity, Web Technologies, and Creative Digital Projects</p>
+      </div>
+
+      <div class="btn-group">
+        <a class="btn" href="#mini-project">View Mini Project</a>
+        <a class="btn" href="#tasks">View 30 Tasks</a>
+      </div>
+    </div>
+
+    <div class="hero-box">
+      <h2>HTML + CSS + JavaScript<br>Assignment<br>2026</h2>
+    </div>
+  </section>
+
+  <!-- Mini Project Section -->
+  <section id="mini-project">
+    <h2 class="section-title">1. My <span>Mini Project</span></h2>
+
+    <div class="project-container">
+      <div class="card">
+        <h3>Project Title</h3>
+        <p><strong>InternReady – Student Internship Platform</strong></p>
+
+        <h3>Short Description</h3>
+        <p>
+          InternReady is a student-focused website that helps learners prepare for internships.
+          It includes internship opportunities, career roadmaps, learning resources, and sections
+          that guide students toward career preparation.
+        </p>
+
+        <h3>Technologies Used</h3>
+        <ul class="features-list">
+          <li>HTML for webpage structure</li>
+          <li>CSS for design and layout</li>
+          <li>JavaScript for interaction</li>
+          <li>GitHub Pages for website hosting</li>
+        </ul>
+
+        <a class="btn" href="https://kiravinarskaa.github.io/mini_project-internship/" target="_blank">
+          Open Live Mini Project
+        </a>
+      </div>
+
+      <div class="card">
+        <h3>Main Features</h3>
+        <ul class="features-list">
+          <li>Homepage with project introduction</li>
+          <li>Internship section for students</li>
+          <li>Career roadmap section</li>
+          <li>Learning resources with useful links</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tasks Section -->
+  <section id="tasks">
+    <h2 class="section-title">2. JavaScript <span>Task List</span></h2>
+    <p class="tasks-intro">
+      Click any task button below. The page will scroll to that task section, show the task description,
+      and display the execution area below it.
+    </p>
+
+    <!-- 30 clickable task links -->
+    <div class="task-list">
+      <a href="#task1">1. Reverse Words</a>
+      <a href="#task2">2. First & Last Character</a>
+      <a href="#task3">3. Longest Word</a>
+      <a href="#task4">4. Title Case</a>
+      <a href="#task5">5. Replace Word</a>
+      <a href="#task6">6. Count Vowels</a>
+      <a href="#task7">7. Array from Popup</a>
+      <a href="#task8">8. Third Element</a>
+      <a href="#task9">9. Last Element Popup</a>
+      <a href="#task10">10. Find Index</a>
+      <a href="#task11">11. Square with map()</a>
+      <a href="#task12">12. Sort Ascending</a>
+      <a href="#task13">13. Splice Replace</a>
+      <a href="#task14">14. Splice Delete + Insert</a>
+      <a href="#task15">15. Arithmetic Function</a>
+      <a href="#task16">16. Factorial</a>
+      <a href="#task17">17. Even or Odd</a>
+      <a href="#task18">18. Max of 3 Numbers</a>
+      <a href="#task19">19. Sum Array</a>
+      <a href="#task20">20. Only 10 Digits</a>
+      <a href="#task21">21. Numeric vs String</a>
+      <a href="#task22">22. Password Validation</a>
+      <a href="#task23">23. Required Field</a>
+      <a href="#task24">24. Signup Form</a>
+      <a href="#task25">25. Output Table</a>
+      <a href="#task26">26. Clear on Reset</a>
+      <a href="#task27">27. Update Object Age</a>
+      <a href="#task28">28. Display Object</a>
+      <a href="#task29">29. Countdown Timer</a>
+      <a href="#task30">30. Hover Event</a>
+    </div>
+
+    <!-- Task 1 -->
+    <div class="task-section" id="task1">
+      <h3>Task 1: Reverse words in a sentence</h3>
+      <p class="description">Enter a sentence. JavaScript reverses the order of the words.</p>
+      <input id="sentence1" type="text" value="I am learning JavaScript">
+      <button onclick="reverseWords()">Run Task</button>
+      <div class="output" id="output1"></div>
+    </div>
+
+    <!-- Task 2 -->
+    <div class="task-section" id="task2">
+      <h3>Task 2: Extract first and last character from a string</h3>
+      <p class="description">Enter any text. The first and last characters will be displayed.</p>
+      <input id="text2" type="text" value="JavaScript">
+      <button onclick="firstLastCharacter()">Run Task</button>
+      <div class="output" id="output2"></div>
+    </div>
+
+    <!-- Task 3 -->
+    <div class="task-section" id="task3">
+      <h3>Task 3: Find longest word from sentence</h3>
+      <p class="description">Enter a sentence. The program finds the longest word.</p>
+      <input id="sentence3" type="text" value="Cybersecurity needs constant practice">
+      <button onclick="findLongestWord()">Run Task</button>
+      <div class="output" id="output3"></div>
+    </div>
+
+    <!-- Task 4 -->
+    <div class="task-section" id="task4">
+      <h3>Task 4: Convert string to Title Case</h3>
+      <p class="description">Enter lowercase text. Each word will start with a capital letter.</p>
+      <input id="text4" type="text" value="welcome to my assignment">
+      <button onclick="convertTitleCase()">Run Task</button>
+      <div class="output" id="output4"></div>
+    </div>
+
+    <!-- Task 5 -->
+    <div class="task-section" id="task5">
+      <h3>Task 5: Replace a word in a string</h3>
+      <p class="description">Enter a sentence, the old word, and the new word.</p>
+      <input id="sentence5" type="text" value="I like HTML">
+      <input id="oldWord5" type="text" value="HTML">
+      <input id="newWord5" type="text" value="JavaScript">
+      <button onclick="replaceWord()">Run Task</button>
+      <div class="output" id="output5"></div>
+    </div>
+
+    <!-- Task 6 -->
+    <div class="task-section" id="task6">
+      <h3>Task 6: Count vowels in a string</h3>
+      <p class="description">Enter text. The program counts vowels: a, e, i, o, u.</p>
+      <input id="text6" type="text" value="education">
+      <button onclick="countVowels()">Run Task</button>
+      <div class="output" id="output6"></div>
+    </div>
+
+    <!-- Task 7 -->
+    <div class="task-section" id="task7">
+      <h3>Task 7: Create an array from user popup input</h3>
+      <p class="description">Click the button and enter comma-separated values in popup.</p>
+      <button onclick="arrayFromPopup()">Open Popup</button>
+      <div class="output" id="output7"></div>
+    </div>
+
+    <!-- Task 8 -->
+    <div class="task-section" id="task8">
+      <h3>Task 8: Display third element from array</h3>
+      <p class="description">Enter array values separated by commas. The third element will be shown.</p>
+      <input id="array8" type="text" value="HTML,CSS,JavaScript,Python">
+      <button onclick="displayThirdElement()">Run Task</button>
+      <div class="output" id="output8"></div>
+    </div>
+
+    <!-- Task 9 -->
+    <div class="task-section" id="task9">
+      <h3>Task 9: Find last element from array using popup</h3>
+      <p class="description">Enter comma-separated values in popup. The last element will be displayed.</p>
+      <button onclick="lastElementPopup()">Open Popup</button>
+      <div class="output" id="output9"></div>
+    </div>
+
+    <!-- Task 10 -->
+    <div class="task-section" id="task10">
+      <h3>Task 10: Find index of a given element in array</h3>
+      <p class="description">Enter array values and the element to search for.</p>
+      <input id="array10" type="text" value="apple,banana,orange,mango">
+      <input id="search10" type="text" value="orange">
+      <button onclick="findIndexElement()">Run Task</button>
+      <div class="output" id="output10"></div>
+    </div>
+
+    <!-- Task 11 -->
+    <div class="task-section" id="task11">
+      <h3>Task 11: Apply map() to square each element</h3>
+      <p class="description">Enter numbers separated by commas. map() will square each number.</p>
+      <input id="array11" type="text" value="1,2,3,4,5">
+      <button onclick="squareWithMap()">Run Task</button>
+      <div class="output" id="output11"></div>
+    </div>
+
+    <!-- Task 12 -->
+    <div class="task-section" id="task12">
+      <h3>Task 12: Sort array in ascending order</h3>
+      <p class="description">Enter numbers separated by commas. They will be sorted from smallest to largest.</p>
+      <input id="array12" type="text" value="9,3,7,1,5">
+      <button onclick="sortAscending()">Run Task</button>
+      <div class="output" id="output12"></div>
+    </div>
+
+    <!-- Task 13 -->
+    <div class="task-section" id="task13">
+      <h3>Task 13: Use splice to replace elements</h3>
+      <p class="description">This task replaces one array element using splice().</p>
+      <button onclick="spliceReplace()">Run Task</button>
+      <div class="output" id="output13"></div>
+    </div>
+
+    <!-- Task 14 -->
+    <div class="task-section" id="task14">
+      <h3>Task 14: Use splice to delete and insert simultaneously</h3>
+      <p class="description">This task deletes elements and inserts new elements using one splice() command.</p>
+      <button onclick="spliceDeleteInsert()">Run Task</button>
+      <div class="output" id="output14"></div>
+    </div>
+
+    <!-- Task 15 -->
+    <div class="task-section" id="task15">
+      <h3>Task 15: Function for arithmetic operations based on user choice</h3>
+      <p class="description">Enter two numbers and choose an arithmetic operator.</p>
+      <input id="num15a" type="number" value="10">
+      <input id="num15b" type="number" value="5">
+      <select id="operator15">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+      </select>
+      <button onclick="arithmeticOperation()">Run Task</button>
+      <div class="output" id="output15"></div>
+    </div>
+
+    <!-- Task 16 -->
+    <div class="task-section" id="task16">
+      <h3>Task 16: Function to calculate factorial</h3>
+      <p class="description">Enter a number. The program calculates its factorial.</p>
+      <input id="number16" type="number" value="5">
+      <button onclick="calculateFactorial()">Run Task</button>
+      <div class="output" id="output16"></div>
+    </div>
+
+    <!-- Task 17 -->
+    <div class="task-section" id="task17">
+      <h3>Task 17: Function to check even or odd</h3>
+      <p class="description">Enter a number. The program checks whether it is even or odd.</p>
+      <input id="number17" type="number" value="8">
+      <button onclick="checkEvenOdd()">Run Task</button>
+      <div class="output" id="output17"></div>
+    </div>
+
+    <!-- Task 18 -->
+    <div class="task-section" id="task18">
+      <h3>Task 18: Function to find maximum of 3 numbers</h3>
+      <p class="description">Enter three numbers. The largest number will be displayed.</p>
+      <input id="num18a" type="number" value="12">
+      <input id="num18b" type="number" value="25">
+      <input id="num18c" type="number" value="7">
+      <button onclick="findMaxOfThree()">Run Task</button>
+      <div class="output" id="output18"></div>
+    </div>
+
+    <!-- Task 19 -->
+    <div class="task-section" id="task19">
+      <h3>Task 19: Function to sum array values</h3>
+      <p class="description">Enter numbers separated by commas. Their sum will be calculated.</p>
+      <input id="array19" type="text" value="10,20,30,40">
+      <button onclick="sumArrayValues()">Run Task</button>
+      <div class="output" id="output19"></div>
+    </div>
+
+    <!-- Task 20 -->
+    <div class="task-section" id="task20">
+      <h3>Task 20: Popup allows only 10 digits input</h3>
+      <p class="description">Enter exactly 10 digits in popup. Letters and other lengths are rejected.</p>
+      <button onclick="tenDigitsPopup()">Open Popup</button>
+      <div class="output" id="output20"></div>
+    </div>
+
+    <!-- Task 21 -->
+    <div class="task-section" id="task21">
+      <h3>Task 21: Detect numeric vs string and apply allowed operations</h3>
+      <p class="description">If both values are numbers, arithmetic is allowed. If text is entered, only addition/concatenation is allowed.</p>
+      <input id="value21a" type="text" value="10">
+      <input id="value21b" type="text" value="20">
+      <select id="operator21">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+      </select>
+      <button onclick="detectNumericString()">Run Task</button>
+      <div class="output" id="output21"></div>
+    </div>
+
+    <!-- Task 22 -->
+    <div class="task-section" id="task22">
+      <h3>Task 22: Validate password minimum length rule</h3>
+      <p class="description">Password must contain at least 8 characters.</p>
+      <input id="password22" type="password" value="12345678">
+      <button onclick="validatePassword()">Validate</button>
+      <div class="output" id="output22"></div>
+    </div>
+
+    <!-- Task 23 -->
+    <div class="task-section" id="task23">
+      <h3>Task 23: Validate required field is not empty</h3>
+      <p class="description">The field must not be empty.</p>
+      <input id="required23" type="text" value="Kira">
+      <button onclick="validateRequiredField()">Validate</button>
+      <div class="output" id="output23"></div>
+    </div>
+
+    <!-- Task 24, 25, 26 use the same signup form -->
+    <div class="task-section" id="task24">
+      <h3>Task 24: Signup form with submit/reset</h3>
+      <p class="description">Fill the form and click Submit. Reset clears the form and output.</p>
+      <form id="signupForm">
+        <input id="signupName" type="text" placeholder="Full Name" required>
+        <input id="signupEmail" type="email" placeholder="Email" required>
+        <input id="signupPassword" type="password" placeholder="Password" required>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+      <div class="output" id="output24"></div>
+    </div>
+
+    <div class="task-section" id="task25">
+      <h3>Task 25: Display form output in a table format</h3>
+      <p class="description">After submitting the signup form in Task 24, the result appears here in table format.</p>
+      <div class="output" id="output25">Submit Task 24 form to display table output.</div>
+    </div>
+
+    <div class="task-section" id="task26">
+      <h3>Task 26: Clear output on reset</h3>
+      <p class="description">When the Reset button in Task 24 is clicked, form output is cleared here and in Task 24.</p>
+      <div class="output" id="output26">Use Reset in Task 24 to clear the output.</div>
+    </div>
+
+    <!-- Task 27 -->
+    <div class="task-section" id="task27">
+      <h3>Task 27: Create person object and update age using input</h3>
+      <p class="description">A person object is created in JavaScript. Enter a new age to update it.</p>
+      <input id="age27" type="number" value="21">
+      <button onclick="updatePersonAge()">Update Age</button>
+      <div class="output" id="output27"></div>
+    </div>
+
+    <!-- Task 28 -->
+    <div class="task-section" id="task28">
+      <h3>Task 28: Display object after update</h3>
+      <p class="description">This displays the current person object after age update.</p>
+      <button onclick="displayPersonObject()">Display Object</button>
+      <div class="output" id="output28"></div>
+    </div>
+
+    <!-- Task 29 -->
+    <div class="task-section" id="task29">
+      <h3>Task 29: Countdown timer using setInterval with Start/Pause/Reset</h3>
+      <p class="description">Set seconds, start countdown, pause it, or reset it.</p>
+      <input id="timerInput" type="number" value="10">
+      <div class="timer-display" id="timerDisplay">10</div>
+      <button onclick="startTimer()">Start</button>
+      <button onclick="pauseTimer()">Pause</button>
+      <button onclick="resetTimer()">Reset</button>
+      <div class="output" id="output29"></div>
+    </div>
+
+    <!-- Task 30 -->
+    <div class="task-section" id="task30">
+      <h3>Task 30: Hover event changes button style on mouse over</h3>
+      <p class="description">Move the mouse over the button. JavaScript changes its style.</p>
+      <button id="hoverButton">Hover Over Me</button>
+      <div class="output" id="output30">Hover over the button to see the event.</div>
+    </div>
+  </section>
+
+  <!-- CV Section -->
+  <section id="cv">
+    <h2 class="section-title">My <span>CV Page</span></h2>
+    <div class="cv-box">
+      <h3>Personal Profile / CV Website</h3>
+      <p>
+        I also created a personal CV webpage to introduce myself, my skills,
+        certificates, experience, and interests in Computer Science and Cybersecurity.
+      </p>
+      <a class="btn" href="https://kiravinarskaa.github.io/my_cv/" target="_blank">Open My CV Page</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <p>This webpage was created as a Web Technologies assignment showcase.</p>
+    <p><strong>Student:</strong> Kira Vinarskaa</p>
+    <p><strong>Mini Project:</strong> InternReady – Student Internship Platform</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Kira Vinarskaa | Web Technologies Assignment</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
